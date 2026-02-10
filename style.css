@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/* rem kollar efter font-size i html taggen. 
+Om du ändrar den, så kommer alla rem förändras också.
+
+html {
+    font-size: 24px;
+}*/
+ul {
+    font-size: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25px;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline;
+}
+
+nav {
+    background-image: linear-gradient(to bottom, rgb(175, 175, 181), rgb(154, 180, 216));
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    padding: 0.3rem 1rem;
+    text-decoration: none;
+}
+
+main {
+    background-image: linear-gradient(to bottom, rgb(206, 215, 224), rgb(73, 81, 138));
+}
+
+.layout {
+    width: 75vw;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+}
+
+.layout-2 {
+    width: 75vw;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    height: 100vh;
+}
+
+#title {
+    font-size: 75px;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.width-to-parent {
+    width: 100%;
+}
+
+.description {
+    display: grid;
+    background-color: rgba(196, 213, 216, 0.456);
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-radius: 20px;
+}
+
+.container-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.description div {
+    display: flex;
+}
+
+.description-text {
+    padding: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.buy-button {
+    border-radius: 0.5rem;
+    padding: 0.3rem 0.5rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    background-color: rgba(240, 255, 255, 0.733);
+    color: darkblue;
+
+    align-items: center;
+}
+
+.buy-button:hover {
+    background-color: black;
+    color: white;
+}
+
+.reviews {
+    grid-column: 1;
+    grid-row: 2;
+    grid-area: b;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color: rgba(182, 195, 198, 0.449);
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.reviews article {
+    margin: 0 4px 0 4px;
+    padding: 0.5rem;
+    background-color: rgba(231, 241, 242, 0.537);
+    border-radius: 0.4rem;
+    height: 10vh;
+    width: 30%;
+    max-width: 200px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-overflow: ellipsis;
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.review-bottom {
+    font-size: 0.8rem;
+}
+
+.review-middle {
+    background-color: black;
+}
+
+#review-title {
+    font-size: 32px;
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+footer {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(149, 149, 149);
+}
+
+.article-learnmore{
+    display: flex;
+    background-color: rgba(196, 213, 216, 0.456);
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 20px;
+}
